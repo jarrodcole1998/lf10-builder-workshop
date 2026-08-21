@@ -1,10 +1,15 @@
-FROM maven:3.9-eclipse-temurin-25-alpine
+FROM eclipse-temurin:21-jdk-alpine
 
 WORKDIR /workspace
 
-COPY pom.xml .
-RUN mvn dependency:go-offline -B
+COPY gradlew .
+COPY gradle/ gradle/
+COPY build.gradle .
+COPY settings.gradle .
 
-COPY .. .
+RUN chmod +x gradlew
+RUN ./gradlew dependencies --no-daemon
 
-CMD ["mvn", "test"]
+COPY src/ src/
+
+ENTRYPOINT ["./gradlew", "run", "-q", "--no-daemon"]

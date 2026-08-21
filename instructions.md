@@ -92,9 +92,3 @@ What do we notice in the case above?:
 #### The Better Builder (Director):
 
 ...
-
-
-
-
-
-
