@@ -31,7 +31,9 @@ _Note: If you are able to get through the tasks easily and have the sense you un
 - Clone this repository
 - Open either the project directory directly or set it as root: `lf10-builder-tasks/`
 - Linux: use the command `./run.sh 1`to run the first tasks main method [change 1 for 2 or 3 to run the respective task]
-- Windows: ...
+- Windows: use the command `run.bat 1` 
+
+
 
 
 
