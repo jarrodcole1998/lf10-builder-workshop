@@ -10,7 +10,7 @@ public class User {
     private String email;
     private Boolean hasDriversLicense;
 
-    private User(...) {
+    private User(UserBuilder builder) {
         this.userID = builder.userID;
         this.age = builder.age;
     }
@@ -36,6 +36,8 @@ public class User {
         }
 
         //Finish adding the methods
+
+        //Add Build method
 
 
     }

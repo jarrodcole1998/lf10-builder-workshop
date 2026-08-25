@@ -33,14 +33,10 @@ public class Task02 {
     public static void main(String[] args){
         System.out.println("Task 2 Executed");
 
-        User user = new User.UserBuilder()
-                .userID(1245)
-                .age(19)
-                .height(166)
-                .build();
+        //Create user with build
 
 
-        user.printAllValues();
+        //user.printAllValues();
 
     }
 }
