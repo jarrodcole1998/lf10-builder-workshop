@@ -89,6 +89,7 @@ What do we notice in the case above?:
 
 
 
-#### The Better Builder (Director):
+#### The Better Builder (Director addition):
 
+The "better Builder" has a simple additional abstraction layer. All it is, is essentially an additional seperate class that acts as a "Cookbook". It holds different methods for different "recipies" of chains and allows you to call one method and have the Director call all other subsequent methods in a pre-formatted chain. This saves you a LOT of time when needing to build massive objects that are the same over and over again. 
 ...
