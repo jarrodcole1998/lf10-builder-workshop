@@ -55,7 +55,7 @@ package workshop.task03;
 
         Good Luck!
 
-        Self Relfection:
+        Self Reflection:
             - How easy did you find it to build the simple builder?
             - Did you manage to get a Director working?
             - What problems did the Director solve? How is this helpful?
